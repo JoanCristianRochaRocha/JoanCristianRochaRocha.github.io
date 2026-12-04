@@ -3,7 +3,7 @@
 MA student in Communication and Translation Technologies at the [University of Geneva](https://www.unige.ch)
 
 ### About me
-MA student in *Translation Technologies* at the University of Geneva, specialising in localisation.
+MA student in *Translation Technologies* at the University of Geneva, specialising in **localisation**.
 
 ### Courses taken
 | Course | Semester |
@@ -40,6 +40,6 @@ This semester, I am taking the following courses:
 - `LICENSE` : the project licence
 
 ## See the website
-[Open my page](https:/joancristianrocharocha.github.io)
+[Open my page](https://joancristianrocharocha.github.io)
 
 > Project created for a university assignment.
