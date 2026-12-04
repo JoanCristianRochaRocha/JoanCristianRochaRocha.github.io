@@ -23,3 +23,16 @@ body{
 	color:#05212b;
 	max-width: 90%;
 }
+
+footer {
+	margin-top: 50px;
+	padding-top: 20px;
+	border-top: 2px solid #0a3e51;
+	text-align: center;
+	font-size: 0.9em;
+	color: #0a3e51;
+}
+
+footer a {
+	color: #CF0063;
+}
