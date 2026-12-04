@@ -22,7 +22,7 @@ MA student in *Translation Technologies* at the University of Geneva, specialisi
 | Project Management and Quality Assurance | Spring |
 | Terminology | Autumn |
 | Understanding Digital Technology 2 | Spring |
-| Web and Multimedia Technologies | ? |
+| Web and Multimedia Technologies | Spring |
 | XML | Autumn |
 
 ### Courses in progress
@@ -40,6 +40,6 @@ This semester, I am taking the following courses:
 - `LICENSE` : the project licence
 
 ## See the website
-[Open my page](https://username.github.io)
+[Open my page](https:/joancristianrocharocha.github.io)
 
 > Project created for a university assignment.
